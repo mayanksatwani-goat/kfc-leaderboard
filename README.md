@@ -18,8 +18,8 @@ A live, self-updating football/futsal leaderboard with player login, stats submi
 
 ### Step 3 — Create the Admin Account
 1. In Supabase → **Authentication → Users → Add user → Create new user**
-2. Email: `ms7goat@kfc-leaderboard.app` (or any email you like)
-3. Password: `bakri69`
+2. Email: `your-admin-email` (or any email you like)
+3. Password: `choose a strong one and never write it in this file`
 4. Click **Create User**
 5. Now go back to **SQL Editor** and run this snippet:
 
@@ -29,7 +29,7 @@ SET role = 'admin', username = 'ms7goat', display_name = 'Admin'
 WHERE email = 'ms7goat@kfc-leaderboard.app';
 ```
 
-> The admin can now log in using username `ms7goat` + password `bakri69` (or with the email directly).
+> The admin can now log in using username `your admin username` + password `your new password` (or with the email directly).
 
 ### Step 4 — Add Supabase Credentials to the App
 1. In Supabase → **Project Settings → API**
