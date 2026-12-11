@@ -25,8 +25,8 @@ A live, self-updating football/futsal leaderboard with player login, stats submi
 
 ```sql
 UPDATE public.profiles
-SET role = 'admin', username = 'ms7goat', display_name = 'Admin'
-WHERE email = 'ms7goat@kfc-leaderboard.app';
+SET role = 'admin', username = 'your username', display_name = 'Admin'
+WHERE email = 'your email';
 ```
 
 > The admin can now log in using username `your admin username` + password `your new password` (or with the email directly).
@@ -71,7 +71,7 @@ Upload your logo file as `logo.png` to the repo root. It will automatically appe
 - View own submission history with approval status
 - "Remember me" session persistence
 
-### Admin (`ms7goat` / `bakri69`)
+### Admin (`username` / `password`)
 - Approval queue — approve or reject pending submissions individually
 - Player management — edit display names, player numbers, view match history
 - Manually add/backdate entries (for importing legacy data)
